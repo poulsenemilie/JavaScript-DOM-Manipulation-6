@@ -1,18 +1,12 @@
 "use strict";
 
-let tableTwoFavorFruitList = ["Mango", "Dragonfruit", "Strawberry", "Blueberry"];
+
+const fruitList = document.querySelector(".fruitList"); 
 
 
-tableTwoFavorFruitList.forEach( fruit => {
-    // console.log(`${fruit}`);
-    let content = "";
-    content += `
-            <li>${fruit}</li>
+let content = "";
 
-    `;
-    document.querySelector(".fruitList").innerHTML += content;
-});
+fruitListContent.forEach( fruit => { content += `<li>${fruit}</li>` });
 
-
-
+fruitListContent.innerHTML = content;
 
